@@ -1,0 +1,13 @@
+# Environment local / prod
+APP_ENV=local
+
+# (optional) set to `false` during local dev to allow non-secure cookies.
+COOKIE_SECURE=false
+
+# Set This to Cloudflare Workers Secrets
+DRIVE_USERNAME=YOUR_USERNAME
+DRIVE_PASS=YOUR_PASSWORD
+
+# JWT Auth Session Signing Key
+# Use to ratate signing key for JWT
+SESSION_SIGNING_KEY=YOUR_KEY

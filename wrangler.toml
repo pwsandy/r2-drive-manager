@@ -1,0 +1,21 @@
+# Set your worker project name here
+name = ""
+main = "src/worker/index.ts"
+
+# Keep this at or close to today's date for up-to-date runtime behavior
+compatibility_date = "2025-06-17"
+
+[observability]
+enabled = true
+
+[env.local]
+vars = { APP_ENV = "local" }
+
+[env.prod]
+vars = { APP_ENV = "prod" }
+
+# Set your d1 bindings here. fill the database_name and database_id with yours.
+[[d1_databases]]
+binding = "DB"
+database_name = ""
+database_id = ""
