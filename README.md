@@ -46,9 +46,9 @@ Your application will be available at [http://localhost:5173](http://localhost:5
 
 Set Secrets in Workers Secrets :
 
-DRIVE_USERNAME=YOUR_SECRETS
-DRIVE_PASS=YOUR_PASS
-SESSION_SIGNING_KEY=YOUR_KEY
+- DRIVE_USERNAME=YOUR_SECRETS
+- DRIVE_PASS=YOUR_PASS
+- SESSION_SIGNING_KEY=YOUR_KEY
 
 ## License
 
